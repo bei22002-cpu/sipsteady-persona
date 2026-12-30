@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2026 John Beimfohr. All rights reserved. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SipSteady customer profile</title>
+<style>
+  :root { --bg:#f6f3ee; --ink:#1e2430; --card:#fff; --line:#ddd4c6; --accent:#2457a6; --thin:#8a5a00; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Palatino Linotype", Palatino, serif; background: var(--bg); color: var(--ink); }
+  header, main { width: min(1080px, calc(100% - 28px)); margin: 0 auto; }
+  header { padding: 26px 0 8px; }
+  h1 { margin:0; font-size: clamp(1.8rem, 4vw, 2.7rem); }
+  nav { display:flex; gap:8px; flex-wrap:wrap; margin: 12px 0; }
+  nav button { border:1px solid var(--line); background:#fff; border-radius: 999px; padding: 7px 12px; cursor:pointer; font: inherit; }
+  nav button.on { background: var(--accent); color:#fff; border-color: var(--accent); }
+  section { display:none; background: var(--card); border:1px solid var(--line); border-radius: 16px; padding: 16px; margin-bottom: 28px; }
+  section.on { display:block; }
+  table { width:100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { border-bottom:1px solid var(--line); text-align:left; padding: 7px 6px; vertical-align: top; }
+  .tag { display:inline-block; border-radius: 999px; padding: 2px 8px; font-size: 0.8rem; background:#e7eef9; }
+  .strong { background:#d9f2e3; } .moderate { background:#fff1cc; } .thin { background:#f8e0d4; }
+  .note { color:#4b5568; }
+  pre { white-space: pre-wrap; background:#f7f4ee; padding: 12px; border-radius: 10px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>SipSteady customer profile</h1>
+    <p>Audience: people deciding whether a reusable reminder bottle is worth buying. Decision this profile informs: what the next product message should promise, and what it should not claim. All evidence below is the invented sample set, plus a second invented set for a desk lamp.</p>
+    <nav id="nav">
+      <button class="on" data-tab="evidence" type="button">Evidence</button>
+      <button data-tab="profile" type="button">Profile</button>
+      <button data-tab="checks" type="button">Checks</button>
+      <button data-tab="assist" type="button">Assistant</button>
+      <button data-tab="second" type="button">Second audience</button>
+    </nav>
+  </header>
+  <main>
+    <section id="evidence" class="on">
+      <h2>Labeled evidence</h2>
+      <p class="note">Quotes stay as written. Patterns and inferences come later.</p>
+      <h3>Reviews</h3>
+      <table>
+        <thead><tr><th>ID</th><th>Review</th></tr></thead>
+        <tbody>
+          <tr><td>R1</td><td>★★★★★ “Lives in my gym bag. The reminder light is the only thing that gets me to drink during long study days.”</td></tr>
+          <tr><td>R2</td><td>★★☆☆☆ “Cap light is cute but the battery died in three weeks. Support was slow.”</td></tr>
+          <tr><td>R3</td><td>★★★★☆ “Love it for hiking weekends. Wish it fit my backpack side pocket.”</td></tr>
+          <tr><td>R4</td><td>★★★☆☆ “Works, but I don’t want another thing to charge.”</td></tr>
+          <tr><td>R5</td><td>★★★★★ “Bought one for my dad. He’s 65 and loves that it’s simple: one button, big light.”</td></tr>
+          <tr><td>R6</td><td>★★★★★ “Great for work-from-home days. I forget to drink until 3pm otherwise.”</td></tr>
+          <tr><td>R7</td><td>★★☆☆☆ “Lid leaks if you tip it in a bag. Returned.”</td></tr>
+          <tr><td>R8</td><td>★★★★☆ “Looks way nicer than my old bottle. Got compliments in class.”</td></tr>
+          <tr><td>R9</td><td>★★★☆☆ “Too pricey for what it is.”</td></tr>
+          <tr><td>R10</td><td>★★★★★ “Training for a half marathon. The reminders keep me on track on long runs.”</td></tr>
+          <tr><td>R11</td><td>★★☆☆☆ “App is required for settings and it kept crashing.”</td></tr>
+          <tr><td>R12</td><td>★★★★☆ “Bought on sale. Would not pay full price.”</td></tr>
+        </tbody>
+      </table>
+      <h3>Forum posts</h3>
+      <table>
+        <thead><tr><th>ID</th><th>Post</th></tr></thead>
+        <tbody>
+          <tr><td>F1</td><td>“Does anyone actually use the reminder feature, or just the bottle? I turned it off after week one. Too many blinks.”</td></tr>
+          <tr><td>F2</td><td>“Tip: set reminders for 9 to 5 only. The night blinking was annoying in my dorm.”</td></tr>
+          <tr><td>F3</td><td>“Is the cap dishwasher safe? Hand-washing the cap with the electronics in it is a pain.”</td></tr>
+          <tr><td>F4</td><td>“I like that it’s not tied to my phone. I don’t need another notification.”</td></tr>
+          <tr><td>F5</td><td>“My old bottle sweats all over my desk. This one doesn’t.”</td></tr>
+          <tr><td>F6</td><td>“Got it as a gift for my sister. She’s into fitness trackers.”</td></tr>
+        </tbody>
+      </table>
+      <h3>Survey, 40 anonymous respondents</h3>
+      <table>
+        <thead><tr><th>ID</th><th>Question</th><th>Results</th></tr></thead>
+        <tbody>
+          <tr><td>S1</td><td>Main reason for buying</td><td>Remember to drink more 45%; replace an old bottle 25%; gift 15%; looks 15%</td></tr>
+          <tr><td>S2</td><td>Biggest frustration</td><td>Charging or battery 35%; price 30%; leaks 20%; app 15%</td></tr>
+          <tr><td>S3</td><td>Preferred reminder</td><td>On the bottle 60%; on my phone 25%; no reminder 15%</td></tr>
+          <tr><td>S4</td><td>Would pay more than $35?</td><td>Yes 20%; no 80%</td></tr>
+        </tbody>
+      </table>
+      <h3>Patterns</h3>
+      <ul>
+        <li>P1 Reminder helps some people drink during study, work, or training: R1, R6, R10. Count 3. Disagreement: F1 turned it off.</li>
+        <li>P2 Charging or battery is a repeated complaint: R2, R4, S2 at 35%. Count 3 sources.</li>
+        <li>P3 Price resistance: R9, R12, S4 80% would not pay more than $35. Count 3.</li>
+        <li>P4 Leak or cleaning friction: R7, F3, S2 leaks 20%. Count 3.</li>
+        <li>P5 Phone-free reminder is liked by some: F4, S3 60% prefer on-bottle. Disagreement: R11 needed the app and it crashed; S3 25% prefer phone.</li>
+        <li>P6 Gift and simple use show up, but thinly: R5, F6, S1 gift 15%.</li>
+      </ul>
+    </section>
+
+    <section id="profile">
+      <h2>Evidence-backed profile</h2>
+      <p><strong>Name used here:</strong> “The forgetful daytime drinker.” This is a label for a pattern, not a real person.</p>
+      <table>
+        <thead><tr><th>Trait</th><th>Inference</th><th>Evidence</th><th>Strength</th></tr></thead>
+        <tbody>
+          <tr><td>Buys mainly to remember to drink</td><td>The reminder is the job, not a bonus.</td><td>S1 45%; R1; R6; R10</td><td><span class="tag strong">Strong</span></td></tr>
+          <tr><td>Uses it across study, desk work, gym, or training</td><td>The day is long and unstructured, so a bottle cue matters.</td><td>R1; R6; R10; R3</td><td><span class="tag strong">Strong</span></td></tr>
+          <tr><td>Prefers a cue on the bottle over a phone alert</td><td>A majority want the reminder on the bottle, and one post rejects another notification.</td><td>S3 60%; F4</td><td><span class="tag moderate">Moderate</span></td></tr>
+          <tr><td>Will walk away over charging, leaks, or price</td><td>Battery, leaks, and price are the named frustrations.</td><td>S2; R2; R4; R7; R9; R12; S4</td><td><span class="tag strong">Strong</span></td></tr>
+          <tr><td>Sometimes bought as a gift for an older or fitness-minded person</td><td>Gift is a minority path, with two stories and 15% of the survey.</td><td>R5; F6; S1 15%</td><td><span class="tag thin">Thin</span></td></tr>
+          <tr><td>Cares about looks</td><td>Looks are a stated buy reason for 15%, and one review mentions compliments.</td><td>S1 15%; R8</td><td><span class="tag thin">Thin</span></td></tr>
+        </tbody>
+      </table>
+      <p>What the next message can say: the bottle reminds you to drink without another phone alert, and the page should answer battery life, leaks, and price. What it should not claim: that every owner loves the blinking light, or that people will pay above $35.</p>
+    </section>
+
+    <section id="checks">
+      <h2>Stereotype check</h2>
+      <table>
+        <thead><tr><th>Tempting stereotype</th><th>Why it fails</th><th>What the evidence allows</th></tr></thead>
+        <tbody>
+          <tr><td>“College students are the customer.”</td><td>Study days, class, and a dorm appear, but so do work-from-home, hiking, a parent, and marathon training.</td><td>Some owners study. Age and school status are mostly unknown.</td></tr>
+          <tr><td>“Older adults need simple gadgets.”</td><td>R5 is one gift story about a 65-year-old. That is not a segment.</td><td>One buyer wanted one button and a big light for a parent.</td></tr>
+          <tr><td>“Athletes are the core buyer.”</td><td>R3 and R10 mention hiking and running. S1 does not list sport as a buy reason.</td><td>Some use it in training. The survey’s top reason is remembering to drink.</td></tr>
+          <tr><td>“People who dislike apps are anti-tech.”</td><td>F4 rejects another notification. R11 complains the required app crashed.</td><td>Some want fewer phone ties, and a crashing app is a product failure.</td></tr>
+        </tbody>
+      </table>
+      <h2>What we do not know</h2>
+      <ul>
+        <li>Ages, jobs, and incomes of the 40 survey respondents.</li>
+        <li>How long the battery lasts for most owners. Only R2 gives “three weeks.”</li>
+        <li>Whether leaks are common or rare beyond R7 and the 20% survey share.</li>
+        <li>The actual price paid, except that R12 bought on sale and S4 asks about $35.</li>
+        <li>Whether the reminder changes how much people drink, or only how they feel about the bottle.</li>
+        <li>Any difference by climate, commute, or disability. The sample does not say.</li>
+      </ul>
+    </section>
+
+    <section id="assist">
+      <h2>Reusable assistant instructions</h2>
+      <pre>You help me build one evidence-backed customer profile. Use only the evidence I paste. Do not invent quotes, counts, ages, jobs, or motives.
+
+Work in this order and wait after each stage:
+1. Label every review, post, and survey row with the ID I give it.
+2. Group similar comments into patterns. Count sources. Note disagreement.
+3. Write inferences and mark them as inferences.
+4. Propose traits only when quote, pattern, and inference all exist. Link every trait to evidence IDs and rate it Strong, Moderate, or Thin.
+5. Run a stereotype check: list tempting stereotypes, say why the evidence does not support them, and write what the evidence does allow.
+6. List what we do not know.
+
+If a trait needs a detail that is not in the evidence, leave it out. Never use real names or personal data.</pre>
+    </section>
+
+    <section id="second">
+      <h2>Second audience test: DeskNest clip lamp</h2>
+      <p>Invented product: a clip lamp for shared desks. Decision: whether the listing should lead with brightness or with quiet, no-app use. Same instructions, new evidence.</p>
+      <table>
+        <thead><tr><th>ID</th><th>Invented evidence</th></tr></thead>
+        <tbody>
+          <tr><td>L1</td><td>Review: “Clips to my shelf. I can read without lighting the whole room.”</td></tr>
+          <tr><td>L2</td><td>Review: “The warm setting is fine. The bright setting buzzes.”</td></tr>
+          <tr><td>L3</td><td>Review: “Returned it. The clip scratched my painted shelf.”</td></tr>
+          <tr><td>L4</td><td>Forum: “No app, thank goodness. I just want a switch.”</td></tr>
+          <tr><td>L5</td><td>Forum: “Wish the cord were longer for a bunk bed.”</td></tr>
+          <tr><td>L6</td><td>Survey, 30 invented respondents: buy to read at night 50%; replace a broken lamp 30%; gift 20%. Biggest frustration: clip damage 40%; short cord 35%; buzz 25%.</td></tr>
+        </tbody>
+      </table>
+      <h3>Profile from that evidence</h3>
+      <table>
+        <thead><tr><th>Trait</th><th>Evidence</th><th>Strength</th></tr></thead>
+        <tbody>
+          <tr><td>Wants light for reading without flooding the room</td><td>L1; L6 50%</td><td><span class="tag moderate">Moderate</span></td></tr>
+          <tr><td>Prefers a plain switch over an app</td><td>L4 only</td><td><span class="tag thin">Thin</span></td></tr>
+          <tr><td>Will reject the lamp if the clip or cord fails the space</td><td>L3; L5; L6 clip 40% and cord 35%</td><td><span class="tag strong">Strong</span></td></tr>
+        </tbody>
+      </table>
+      <p>Stereotype check: do not say “students in dorms” from the bunk-bed post alone. What we do not know: room types for most buyers, and whether the buzz happens on every unit. The listing can lead with clip-safe use and cord length. Brightness is not the supported lead.</p>
+    </section>
+  </main>
+<script>
+  document.getElementById("nav").onclick = (e) => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b === btn));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("on", s.id === btn.dataset.tab));
+  };
+</script>
+</body>
+</html>
